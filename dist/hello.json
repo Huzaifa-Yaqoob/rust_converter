@@ -1,0 +1,7 @@
+{
+  "metadata": {
+    "title": "I am a title",
+    "date": null
+  },
+  "html": "<h1>My Project</h1>\n<p>This is built in <strong>Rust</strong>.</p>\n<ul>\n<li>Fast</li>\n<li>Safe</li>\n</ul>\n"
+}
